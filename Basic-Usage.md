@@ -1,4 +1,3 @@
-# AcclaroAPI-Toolkits-Bash
 ## Scripts
 ### List
 * `myAcclaro-API-sample.sh` - API wrapped up in bash functions using cURL.
