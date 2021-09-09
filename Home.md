@@ -1,1 +1,2 @@
-Welcome to the AcclaroAPI-Toolkits-Bash wiki!
+## Introduction
+The script is designed to create a translation Order, add files/strings to it, submit the order and then retrieve the translated strings/files once complete. To do so, the Orders, Files and Strings are assigned IDs that are used during the process.
