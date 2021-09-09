@@ -17,7 +17,12 @@ By typing `help` we will get on screen the available options for the console. Ad
 
 #### Example:
 ```
-MyAcclaro@test> send-file 15554 en-us de-de ./mySourceFile.docx
+MyAcclaro@test.acclaro.com> ls
+test
+MyAcclaro@test.acclaro.com> cd test
+MyAcclaro@test.acclaro.com> ls
+mySourceFile.docx
+MyAcclaro@test.acclaro.com> send-file 15554 en-us de-de ./mySourceFile.docx
 ```
 
 ## Using the console
