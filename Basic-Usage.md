@@ -1,5 +1,3 @@
-## Introduction
-The script is designed to create a translation Order, add files/strings to it, submit the order and then retrieve the translated strings/files once complete. To do so, the Orders, Files and Strings are assigned IDs that are used during the process.
 ## First steps sending a file
 In this section we will show how to perform the basic actions to create an Order, send files, submit the order and retrieve the translated files once the Order is complete. 
 ### 1. Creating an Order for Files
