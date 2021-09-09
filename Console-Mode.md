@@ -1,7 +1,7 @@
 ## Introduction
 The script carries additional functionality that allows the script to run in console mode, i.e. imputing parameters directly in a console rather than invoking the script each time.
 
-(*) Please note this functionality is experimental and it is not meant for production purposes. It was created while doing a lab on REST API and we decided to publish it so that it serves as a code example. 
+:warning: Please note this functionality is experimental and it is not meant for production purposes. It was created while doing a lab on REST API and we decided to publish it so that it serves as a code example. 
 
 ## Starting the console
 To start the console, we will invoke the argument `--console`
