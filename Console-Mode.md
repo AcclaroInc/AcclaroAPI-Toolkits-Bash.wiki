@@ -1,0 +1,35 @@
+## Introduction
+The script carries additional functionality that allows the script to run in console mode, i.e. imputing parameters directly in a console rather than invoking the script each time.
+
+(*) Please note this functionality is experimental and it is not meant for production purposes. It was created while doing a lab on REST API and we decided to publish it so that it serves as a code example. 
+
+## Starting the console
+To start the console, we will invoke the argument `--console`
+#### Example
+```
+./myacclaro.sh --console
+```
+
+### Available options
+By typing `help` we will get on screen the available options for the console. Additional, the console supports navigation through the filesystem and basic bash parameters: `ls`, `cd`, `pwd`, `grep`, `find`, `cat`, `less`; `[CTRL+C]` is captured by this script and behaves in the same way as it would do in bash. 
+
+All file paths needed by the console are relative to the working directory, so the user can navigate to the directory of his/her convenience while running the console. 
+
+#### Example:
+```
+MyAcclaro@test> send-file 15554 en-us de-de ./mySourceFile.docx
+```
+
+## Using the console
+### Logging in
+In order for the script to run, we need to set the domain of the MyAcclaro instance we will be connecting to and the API key. For this, the console mode has an interactive login which will prompt for these values and store these in memory to be used along the console session. These variables will be flushed once the script is terminated. 
+
+#### Example
+```
+MyAcclaro@DISCONNECTED>login
+Please enter the MyAcclaro domain: test.acclaro.com
+Please paste your API key here: ep98r74985hkjdsafh21439857dlkjsafhdlkasjfho9843q25ryghadsl9o23r4ej
+2021-09-09 16:12:56 :: [SUCCESS] - Welcome back User!
+MyAcclaro@test.acclaro.com>
+```
+
