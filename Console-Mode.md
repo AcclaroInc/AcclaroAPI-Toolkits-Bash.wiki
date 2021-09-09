@@ -13,7 +13,7 @@ To start the console, we will invoke the argument `--console`
 ### Available options
 By typing `help` we will get on screen the available options for the console. Additional, the console supports navigation through the filesystem and basic bash parameters: `ls`, `cd`, `pwd`, `grep`, `find`, `cat`, `less`; `[CTRL+C]` is captured by this script and behaves in the same way as it would do in bash. 
 
-All file paths needed by the console are relative to the working directory, so the user can navigate to the directory of his/her convenience while running the console. 
+:information_source: All file paths needed by the console are relative to the working directory, so the user can navigate to the directory of his/her convenience while running the console. 
 
 #### Example:
 ```
