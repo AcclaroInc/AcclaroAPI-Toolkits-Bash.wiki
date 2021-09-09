@@ -1,0 +1,2 @@
+|© 2021 ACCLARO INC. ALL RIGHTS RESERVED.||[About Us](http://www.acclaro.com/translation-agency/)|[Our Blog](http://www.acclaro.com/translation-blog/)|[Quick Start Guide](https://apisandbox.acclaro.com/download/pagefile/5)|[Feedback](https://github.com/AcclaroInc/AcclaroAPI-Toolkits-Bash/issues/new/choose)|[Contact Us](https://www.acclaro.com/contact/)|
+|---|---|---|---|---|---|---|
