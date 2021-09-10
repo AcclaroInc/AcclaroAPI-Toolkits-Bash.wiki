@@ -59,6 +59,7 @@ Now we will add source files to the given Order, which is the source content to 
 MyAcclaro@test.acclaro.com>send-file ... en-us de-de ./mySourceFile.docx
 ...
 ```
+Please check the [example above](https://github.com/AcclaroInc/AcclaroAPI-Toolkits-Bash/wiki/Console-Mode#example-1) regarding the navigation options
 
 ### Submit the Order for translation
 Once we have added the files we want to translate, we will submit the Order for translation
