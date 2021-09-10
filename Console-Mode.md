@@ -42,3 +42,40 @@ Please paste your API key here: ep98r74985hkjdsafh21439857dlkjsafhdlkasjfho9843q
 MyAcclaro@test.acclaro.com>
 ```
 
+The rest of the commands can be ran directly after login, and there will be no need to input the API key or the domain again. 
+
+### Create an Order
+First of all we need to create an Order and set a name for it
+#### Example
+```
+MyAcclaro@test.acclaro.com>create-order "My first Order"
+...
+```
+
+### Add files to the Order
+Now we will add source files to the given Order, which is the source content to be translated
+#### Example
+```
+MyAcclaro@test.acclaro.com>send-file ... en-us de-de ./mySourceFile.docx
+...
+```
+
+### Submit the Order for translation
+Once we have added the files we want to translate, we will submit the Order for translation
+#### Example
+```
+MyAcclaro@test.acclaro.com>submit-order ...
+...
+```
+### Checking for the Order Status
+We can query for all Order statuses or for one specific Order status when needed
+#### Example for all Orders
+```
+MyAcclaro@test.acclaro.com>get-all-order-details
+...
+```
+#### Example for one Order
+```
+MyAcclaro@test.acclaro.com>get-order-details ...
+...
+```
