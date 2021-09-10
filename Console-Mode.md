@@ -49,15 +49,17 @@ First of all we need to create an Order and set a name for it
 #### Example
 ```
 MyAcclaro@test.acclaro.com>create-order "My first Order"
-...
+2021-09-10 19:57:10 :: [SUCCESS] - Your Order for Files has been created and has id [79810]
+MyAcclaro@test.acclaro.com>
 ```
 
 ### Add files to the Order
 Now we will add source files to the given Order, which is the source content to be translated
 #### Example
 ```
-MyAcclaro@test.acclaro.com>send-file ... en-us de-de ./mySourceFile.docx
-...
+MyAcclaro@test.acclaro.com>send-file 79810 en-us de-de ./mySourceFile.docx
+2021-09-10 20:03:24 :: [SUCCESS] - Your source file has been posted to Order [79810] and has File ID: [247904]
+MyAcclaro@test.acclaro.com>
 ```
 Please check the [example above](https://github.com/AcclaroInc/AcclaroAPI-Toolkits-Bash/wiki/Console-Mode#example-1) regarding the navigation options
 
@@ -65,18 +67,38 @@ Please check the [example above](https://github.com/AcclaroInc/AcclaroAPI-Toolki
 Once we have added the files we want to translate, we will submit the Order for translation
 #### Example
 ```
-MyAcclaro@test.acclaro.com>submit-order ...
-...
+MyAcclaro@test.acclaro.com>submit-order 79810
+2021-09-10 20:04:15 :: [SUCCESS] - Your Order [79810] has beeen submitted
+MyAcclaro@test.acclaro.com>
 ```
 ### Checking for the Order Status
 We can query for all Order statuses or for one specific Order status when needed
 #### Example for all Orders
 ```
 MyAcclaro@test.acclaro.com>get-all-order-details
-...
+2021-09-10 20:06:58 :: [SUCCESS] - Please see a list of Orders bellow
+Order ID  Order Name                                        Status          Process Type  Creator            Due Date
+--------  ----------                                        ------          ------------  -------            --------
+79810     My first Order                                    in preparation  file          msanz@acclaro.com
+79809     My Test Order                                     new             file          msanz@acclaro.com
+79808     Test API Strings Order - manual 5399 #2           new             file          msanz@acclaro.com  2021-09-20T13:40:29-04:00
+
+MyAcclaro@test.acclaro.com>
 ```
 #### Example for one Order
 ```
-MyAcclaro@test.acclaro.com>get-order-details ...
-...
+MyAcclaro@test.acclaro.com>get-order-details 79810
+2021-09-10 20:06:04 :: [SUCCESS] - Your Order [79810] has the following attributes:
+
+        * Order ID: 79810
+        * Order Name: My first Order
+        * Status: in preparation
+        * Process Type: file
+        * Source Language: en-us
+        * Target Language(s): de-de
+        * Creation Date: 2021-09-10T13:57:25-04:00
+        * Created By: msanz@acclaro.com
+        * Due date:
+
+MyAcclaro@test.acclaro.com>
 ```
