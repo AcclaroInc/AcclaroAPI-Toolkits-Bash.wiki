@@ -77,11 +77,11 @@ We can query for all Order statuses or for one specific Order status when needed
 ```
 MyAcclaro@test.acclaro.com>get-all-order-details
 2021-09-10 20:06:58 :: [SUCCESS] - Please see a list of Orders bellow
-Order ID  Order Name                                        Status          Process Type  Creator            Due Date
---------  ----------                                        ------          ------------  -------            --------
-79810     My first Order                                    in preparation  file          user@acclaro.com
-79809     My Test Order                                     new             file          user@acclaro.com
-79808     Test API Strings Order - manual 5399 #2           new             file          user@acclaro.com  2021-09-20T13:40:29-04:00
+Order ID  Order Name             Status          Process Type  Creator            Due Date
+--------  ----------             ------          ------------  -------            --------
+79810     My first Order         in preparation  file          user@acclaro.com
+79809     Dummy Order #1         new             file          user@acclaro.com
+79808     Dummy Order #2         new             file          user@acclaro.com   2021-09-20T13:40:29-04:00
 
 MyAcclaro@test.acclaro.com>
 ```
